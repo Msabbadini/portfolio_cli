@@ -1,0 +1,15 @@
+{%extends "base.html" %}
+
+{% block title %}
+<title>Confirmer la suppression de l'article</title>
+{% endblock %}
+
+{% block content %}
+ <form method="post">
+   {% csrf_token %}
+   <p> Êtes-vous sûr de vouloir supprimer "{{ object}}" </p>
+
+  <button class='btn btn-delete' type="submit" value="Confirmer la suppression"/>
+ </form>
+ {% endblock %}
+

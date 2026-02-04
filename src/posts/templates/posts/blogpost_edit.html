@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}
+<title>Editer un nouvel article</title>
+{% endblock %}
+
+{% block content %}
+<h1>Éditer l'article</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form }}
+    <button class='btn btn-submit' type="submit">Éditer</button>
+</form>
+{% endblock %}
